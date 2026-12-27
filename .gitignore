@@ -1,0 +1,27 @@
+# Local-only production and credentials
+/Films/
+/Tools/
+/Archive/
+/work/
+/output/
+**/.build/
+**/__pycache__/
+*.pyc
+*.zip
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.flac
+*.m4a
+*.exe
+*.dll
+*.lib
+*.obj
+*.log
+.env
+.env.*
+**/secrets/
+**/credentials/
+**/api_keys/

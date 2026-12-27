@@ -1,0 +1,14 @@
+interface:
+  display_name: Cinematic Production
+  short_description: Режиссура и технические задания для оригинального 3D-кино
+  default_prompt: Используй cinematic-production для подготовки следующего фильма
+    и задания Astra.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
